@@ -9,6 +9,22 @@ body {
     color: #333;
     line-height: 1.8;
 }
+/* 新增导航样式 */
+nav{
+    background-color:#2c4d75;
+    text-align:center;
+    padding:12px;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:16px;
+}
+nav a:hover{
+    color:#a6c8ee;
+}
+
 header {
     background-color: #406896;
     color: white;
